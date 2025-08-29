@@ -496,8 +496,8 @@ header.scrolled {
   max-width: 850px;
 }
 
-.info-text h2 {
-  font-size: 50px;
+.info__title {
+  font-size: clamp(24px, 5vw, 50px);
   font-weight: 700;
   color: #1a202c;
   margin-bottom: 16px;
@@ -505,7 +505,18 @@ header.scrolled {
   margin-top: 50px;
 }
 
+.info-title {
+  font-size: clamp(24px, 5vw, 50px);
+  font-weight: 700;
+  color: #1a202c;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
 .info-benefits-title {
+  font-size: clamp(18px, 4vw, 30px);
+  font-weight: 700;
+  color: #1a202c;
   margin: 30px;
 }
 
@@ -514,6 +525,7 @@ header.scrolled {
 }
 
 .info-text ul li {
+  font-weight: 400;
   font-size: 34px;
   color: #19191a;
   margin-bottom: 12px;
@@ -656,6 +668,7 @@ header.scrolled {
 
   .info-text ul li {
     font-size: 1rem;
+    text-align: left;
   }
 
   .benefits-list {
@@ -773,7 +786,7 @@ header.scrolled {
   color: white;
 }
 
-.card h4 {
+.card h3 {
   font-size: 24px;
   font-weight: 700;
   margin-bottom: 4px;
@@ -792,6 +805,8 @@ header.scrolled {
 }
 
 .btn2 {
+  position: relative;
+  overflow: hidden;
   background-color: white;
   color: #0061fe;
   border: none;
@@ -804,7 +819,35 @@ header.scrolled {
   margin-bottom: 16px;
 }
 
+.btn2::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(0, 97, 254, 0.3), 
+    transparent
+  );
+  transition: left 0.5s ease;
+}
+
+.btn2:hover::before {
+  left: 100%;
+}
+
+.btn2:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0, 97, 254, 0.25);
+}
+
+
 .btn {
+  position: relative;
+  overflow: hidden;
   background-color: #0061fe;
   color: #fff;
   border: none;
@@ -815,6 +858,34 @@ header.scrolled {
   font-size: 18px;
   transition: all 0.3s ease;
   margin-bottom: 16px;
+}
+
+/* Yaltirash effekt pseudo-element */
+.btn::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.5),
+    transparent
+  );
+  transition: left 0.5s ease;
+}
+
+/* Hover effekt */
+.btn:hover::before {
+  left: 100%;
+}
+
+/* Hover tugma ko‘tarilishi va soyasi */
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(0, 97, 254, 0.3);
 }
 
 .card2__subtitle {
@@ -1107,14 +1178,14 @@ header.scrolled {
   color: #fff;
 }
 
-.progress-step h4 {
-  font-size: 20px;
+.progress-step h3 {
+  font-size: clamp(14px, 3vw, 20px);
   color: black;
   margin-bottom: 5px;
   transition: all 0.3s ease;
 }
 
-.progress-step.active h4 {
+.progress-step.active h3 {
   color: #0061fe;
   font-weight: bold;
 }
@@ -1247,7 +1318,7 @@ header.scrolled {
     right: 10px;
   }
 
-  .progress-step h4 {
+  .progress-step h3 {
     font-size: 16px;
   }
 
@@ -1538,7 +1609,7 @@ header.scrolled {
   margin-bottom: 15px;
 }
 
-.footer-col h4 {
+.footer-col h3 {
   font-weight: 700;
   font-size: 16px;
   color: #111827;

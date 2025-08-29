@@ -7,10 +7,6 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
     />
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
-    />
 
     <link rel="stylesheet" href="./style.css" />
     <link
@@ -28,8 +24,8 @@
           <img loading="lazy" class="logo" src="./images/logo.svg" alt="Logo" />
         </a>
         <div class="header__right">
-          <a class="header__btn" href="tel:+998949933151">Bog'lanish</a>
-          <div class="header__menu" id="menuBtn">
+          <a class="header__btn" href="tel:+998949933151" aria-label="Bog'lanish">Bog'lanish</a>
+          <div class="header__menu" id="menuBtn" role="button" aria-label="Menyu ochish">
             <i class="fa-solid fa-bars"></i>
           </div>
         </div>
@@ -74,7 +70,7 @@
           <div class="hero-media">
             <img
               loading="lazy"
-              src="./images/laptop.png"
+              src="./images/laptop.jpg"
               alt="Laptop displaying CRM dashboard"
               class="hero-img"
             />
@@ -147,7 +143,7 @@
         <div class="info-block">
           <div class="col">
             <div class="info-text">
-              <h2>Kimlar uchun?</h2>
+              <h3 class="info__title">Kimlar uchun?</h3>
               <ul>
                 <li>
                   <i class="fa-solid fa-circle"></i>Tez o‘sayotgan bizneslar
@@ -184,7 +180,7 @@
               class="info-image"
             />
             <div class="info-text">
-              <h2 class="info-title">Nima uchun sizga kerak?</h2>
+              <h3 class="info-title">Nima uchun sizga kerak?</h3>
               <ul>
                 <li>
                   <i class="fa-solid fa-circle"></i>
@@ -287,7 +283,7 @@
               />
             </div>
             <span class="price">$1,500</span>
-            <button class="btn">HOZIROQ BOSHLASH →</button>
+            <button class="btn" aria-label="HOZIROQ BOSHLASH">HOZIROQ BOSHLASH →</button>
             <ul class="features">
               <li>20 tagacha foydalanuvchi uchun kirish</li>
               <li>Xodimlar ma’lumotini saqlash va tartibga solish</li>
@@ -311,7 +307,7 @@
           <div class="card2 card-basic">
             <div class="card__wrapper">
               <div>
-                <h4>Rivojlanish</h4>
+                <h3>Rivojlanish</h3>
                 <p>Bir martalik To'lov, Butun Umrlik Foydalanish</p>
               </div>
               <img
@@ -322,7 +318,7 @@
               />
             </div>
             <span class="price2">$2,250</span>
-            <button class="btn2">HOZIROQ BOSHLASH →</button>
+            <button class="btn2" aria-label="HOZIROQ BOSHLASH">HOZIROQ BOSHLASH →</button>
             <ul class="features2">
               <li>“Boshlash” paket ichidagi barcha xususiyatlar</li>
               <li>Bo‘limlar va lokatsiyalarni alohida yuritish</li>
@@ -343,7 +339,7 @@
           <div class="card card-basic">
             <div class="card__wrapper">
               <div>
-                <h4>Ustunlik</h4>
+                <h3>Ustunlik</h3>
                 <p>Bir martalik To'lov, Butun Umrlik Foydalanish</p>
               </div>
               <img
@@ -354,7 +350,7 @@
               />
             </div>
             <span class="price">$3,000</span>
-            <button class="btn">HOZIROQ BOSHLASH →</button>
+            <button class="btn" aria-label="HOZIROQ BOSHLASH">HOZIROQ BOSHLASH →</button>
             <ul class="features">
               <li>Cheklanmagan foydalanuvchi qo'shish</li>
               <li>Kompaniyani sathli bilan integratsiya</li>
@@ -400,7 +396,7 @@
               <div class="card2 card-basic">
                 <div class="card__wrapper">
                   <div>
-                    <h4>Rivojlanish</h4>
+                    <h3>Rivojlanish</h3>
                     <p>Bir martalik To'lov, Butun Umrlik Foydalanish</p>
                   </div>
                   <img
@@ -411,7 +407,7 @@
                   />
                 </div>
                 <span class="price2">$2,250</span>
-                <button class="btn2">HOZIROQ BOSHLASH →</button>
+                <button class="btn2" aria-label="HOZIROQ BOSHLASH">HOZIROQ BOSHLASH →</button>
                 <ul class="features2">
                   <li>“Boshlash” paket ichidagi barcha xususiyatlar</li>
                   <li>Bo‘limlar va lokatsiyalarni alohida yuritish</li>
@@ -434,7 +430,7 @@
               <div class="card card-basic">
                 <div class="card__wrapper">
                   <div>
-                    <h4>Ustunlik</h4>
+                    <h3>Ustunlik</h3>
                     <p>Bir martalik To'lov, Butun Umrlik Foydalanish</p>
                   </div>
                   <img
@@ -445,7 +441,7 @@
                   />
                 </div>
                 <span class="price">$3,000</span>
-                <button class="btn">HOZIROQ BOSHLASH →</button>
+                <button class="btn" aria-label="HOZIROQ BOSHLASH">HOZIROQ BOSHLASH →</button>
                 <ul class="features">
                   <li>Cheklanmagan foydalanuvchi qo'shish</li>
                   <li>Kompaniyani sathli bilan integratsiya</li>
@@ -478,7 +474,7 @@
               <div class="card card-basic">
                 <div class="card__wrapper">
                   <div>
-                    <h4>Boshlash</h4>
+                    <h3>Boshlash</h3>
                     <p>Bir martalik To'lov, Butun Umrlik Foydalanish</p>
                   </div>
                   <img
@@ -489,7 +485,7 @@
                   />
                 </div>
                 <span class="price">$1,500</span>
-                <button class="btn">HOZIROQ BOSHLASH →</button>
+                <button class="btn" aria-label="HOZIROQ BOSHLASH">HOZIROQ BOSHLASH →</button>
                 <ul class="features">
                   <li>20 tagacha foydalanuvchi uchun kirish</li>
                   <li>Xodimlar ma’lumotini saqlash va tartibga solish</li>
@@ -540,27 +536,27 @@
         <div class="progress-line">
           <div class="progress-step active" data-index="0">
             <div class="step-marker">1</div>
-            <h4>Audit</h4>
+            <h3>Audit</h3>
             <p>1 hafta</p>
           </div>
           <div class="progress-step" data-index="1">
             <div class="step-marker">2</div>
-            <h4>Yechim</h4>
+            <h3>Yechim</h3>
             <p>3 kun</p>
           </div>
           <div class="progress-step" data-index="2">
             <div class="step-marker">3</div>
-            <h4>CRM Qurilishi</h4>
+            <h3>CRM Qurilishi</h3>
             <p>14 kun+</p>
           </div>
           <div class="progress-step" data-index="3">
             <div class="step-marker">4</div>
-            <h4>Back-end</h4>
+            <h3>Back-end</h3>
             <p>21-30 kun</p>
           </div>
           <div class="progress-step" data-index="4">
             <div class="step-marker">5</div>
-            <h4>Test & Ta'lim</h4>
+            <h3>Test & Ta'lim</h3>
             <p>7 kun</p>
           </div>
         </div>
@@ -757,7 +753,7 @@
 
         <!-- 2-qism -->
         <div class="footer-col">
-          <h4>KOMPANIYA</h4>
+          <h3>KOMPANIYA</h3>
           <ul>
             <li><a href="#">Bosh sahifa</a></li>
             <li><a href="#">Nimalar qilamiz</a></li>
@@ -769,7 +765,7 @@
 
         <!-- 3-qism -->
         <div class="footer-col">
-          <h4>BIZNING XIZMATLAR</h4>
+          <h3>BIZNING XIZMATLAR</h3>
           <ul>
             <li><a href="#">CRM & Avtomatlashtirish</a></li>
             <li><a href="#">Websaytingizga ega bo‘lish</a></li>
@@ -782,7 +778,7 @@
 
         <!-- 4-qism -->
         <div class="footer-col">
-          <h4>ALOQA MA’LUMOTLARI</h4>
+          <h3>ALOQA MA’LUMOTLARI</h3>
           <ul>
             <li>
               <i class="fa-solid fa-location-dot"></i> Bog‘ishamol Ko‘chasi,
@@ -811,7 +807,6 @@
     </footer>
     <!-- Footer -->
 
-    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
     <script src="./script.js"></script>
   </body>
 </html>
